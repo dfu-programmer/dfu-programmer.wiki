@@ -8,7 +8,7 @@ You can get the source directly from the GitHub repo, or you can download the st
 http://sourceforge.net/projects/dfu-programmer/files
 
 ###dfu-programmer documentation
-Link to copy of the [documentation](http://htmlpreview.github.io/?https://github.com/dfu-programmer/dfu-programmer/blob/master/docs/dfu-programmer.html) in this repo
+Link to copy of the [documentation](http://htmlpreview.github.io/?http://github.com/dfu-programmer/dfu-programmer/blob/master/docs/dfu-programmer.html) in this repo
 
 ###Atmel bootloader usage documentation
 [AVR32 UC3 A0, A1, A3, B0, B1 DFU Boot Loader v1.0.3](http://www.atmel.com/images/doc7745.pdf): Application note for batchISP & avr32 studio usage, fuse & user page information
