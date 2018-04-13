@@ -7,10 +7,10 @@ This project was originally hosted in a Subversion repository at [sourceforge](h
 You can get the source directly from the GitHub repo, or you can download the stable release tarball from Sourceforge. Windows users can also download an executable version complete with USB drivers.
 http://sourceforge.net/projects/dfu-programmer/files
 
-###dfu-programmer documentation
+### dfu-programmer documentation
 Link to copy of the [documentation](http://htmlpreview.github.io/?http://github.com/dfu-programmer/dfu-programmer/blob/master/docs/dfu-programmer.html) in this repo
 
-###Atmel bootloader usage documentation
+### Atmel bootloader usage documentation
 [AVR32 UC3 A0, A1, A3, B0, B1 DFU Boot Loader v1.0.3](http://www.atmel.com/images/doc7745.pdf): Application note for batchISP & avr32 studio usage, fuse & user page information
 
 [AVR32 UC3 C0, C1, C2 DFU Boot Loader v1.1.0](http://www.atmel.com/images/doc32166.pdf): Application note for batchISP & avr32 studio usage, fuse & user page information
@@ -19,7 +19,7 @@ Link to copy of the [documentation](http://htmlpreview.github.io/?http://github.
 
 [AT90USB Firmware Upgrade](http://www.atmel.com/Images/doc7769.pdf): Application Note for FLIP and AT90USB
 
-###Atmel DFU Protocol Documentation
+### Atmel DFU Protocol Documentation
 [UC3 USB DFU Bootloader Protocol](http://www.atmel.com/images/doc32131.pdf) - protocol for AVR32 devices
 
 [AT89C5131 USB Bootloader Datasheet](http://www.atmel.com/Images/doc4287.pdf) - protocol for AT89C device
@@ -28,7 +28,7 @@ Link to copy of the [documentation](http://htmlpreview.github.io/?http://github.
 
 [AVR USB DFU Flip Protocol](http://www.atmel.com/images/doc8457.pdf) - protocol of FLIP
 
-###Bootloader source code
+### Bootloader source code
 [Source code for v1.0.3 AVR32 Bootloader from Atmel Software Framework](http://www.atmel.com/System/BaseForm.aspx?target=tcm:26-17580) see SERVICES/USB/CLASS/DFU/EXAMPLES/ISP/
 
 ### Other Links
