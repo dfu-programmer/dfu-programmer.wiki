@@ -32,7 +32,8 @@ Link to copy of the [documentation](http://htmlpreview.github.io/?http://github.
 [Source code for v1.0.3 AVR32 Bootloader from Atmel Software Framework](http://www.atmel.com/System/BaseForm.aspx?target=tcm:26-17580) see SERVICES/USB/CLASS/DFU/EXAMPLES/ISP/
 
 ### Bootloader binaries 
-[For atmegaXXuY and at90usbxxx chips no source is available, just the hex files](http://ww1.microchip.com/downloads/en/DeviceDoc/megaUSB_DFU_Bootloaders.zip)
+[ATMEGAxxUy and AT90USBxxx binaries](http://ww1.microchip.com/downloads/en/DeviceDoc/megaUSB_DFU_Bootloaders.zip)
+For ATMEGAxxUy and AT90USBxxx  chips no source is available, just the hex files.
 
 ### Other Links
 Mailing List: [dfu-programmer-user@lists.sourceforge.net](mailto:dfu-programmer-user@lists.sourceforge.net)
